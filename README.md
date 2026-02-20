@@ -1,4 +1,6 @@
 # nsa-factorial
 prueba de software avanzada
 
-* Ejercicio de factoriales *
+## Requisitos
+* Java JDK 11
+* Ejercicio de factoriales
